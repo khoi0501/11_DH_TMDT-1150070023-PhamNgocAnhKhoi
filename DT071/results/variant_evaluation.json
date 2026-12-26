@@ -1,0 +1,644 @@
+{
+  "baseline_regex": {
+    "metrics": {
+      "n_secrets": 1567,
+      "n_non_secrets": 2511,
+      "tp": 395,
+      "fp": 17,
+      "fn": 1172,
+      "recall": 0.2521,
+      "precision": 0.9587,
+      "f1": 0.3992,
+      "over_redaction": 0.0068,
+      "over_redaction_by_group": {
+        "hard_neg_other": 0.0237,
+        "hard_neg_pii": 0.0016
+      },
+      "recall_by_label_type": {
+        "anthropic_api_key": 1.0,
+        "aws_access_key_id": 1.0,
+        "aws_secret_access_key": 0.5,
+        "azure_storage_key": 1.0,
+        "basic_auth_header": 1.0,
+        "datadog_api_key": 0.4444,
+        "db_connection_string": 1.0,
+        "digitalocean_token": 1.0,
+        "discord_bot_token": 0.875,
+        "gcp_api_key": 1.0,
+        "gcp_service_account": 1.0,
+        "generic_api_key": 0.0326,
+        "generic_high_entropy": 0.0455,
+        "generic_password": 0.1384,
+        "github_pat_classic": 1.0,
+        "github_pat_fine_grained": 1.0,
+        "github_token_oauth": 0.0909,
+        "gitlab_pat": 1.0,
+        "huggingface_token": 1.0,
+        "jwt": 1.0,
+        "npm_token": 1.0,
+        "openai_api_key": 0.3889,
+        "private_key_pem": 1.0,
+        "pypi_token": 1.0,
+        "sendgrid_api_key": 1.0,
+        "shopify_token": 1.0,
+        "slack_token": 1.0,
+        "slack_webhook": 1.0,
+        "stripe_secret_key": 0.4091,
+        "telegram_bot_token": 0.0909,
+        "twilio_api_key": 0.5385
+      }
+    },
+    "timing": {
+      "runs": 3,
+      "invalid_runs": 0,
+      "total_texts": 1925,
+      "per_run_sec": [
+        0.3109,
+        0.2935,
+        0.3349
+      ],
+      "mean_total_sec": 0.3131,
+      "std_total_sec": 0.0207,
+      "mean_ms_per_text": 0.163,
+      "kchar_per_sec": 5902.42
+    },
+    "resources": {
+      "mean_cpu_sec": 0.2969,
+      "peak_python_memory_mb": 0.005,
+      "note": "in_process_python"
+    },
+    "bootstrap_ci95": {
+      "recall": {
+        "ci95_low": 0.2299,
+        "ci95_high": 0.2781
+      },
+      "precision": {
+        "ci95_low": 0.9372,
+        "ci95_high": 0.9788
+      },
+      "f1": {
+        "ci95_low": 0.3708,
+        "ci95_high": 0.4308
+      },
+      "over_redaction": {
+        "ci95_low": 0.0033,
+        "ci95_high": 0.0108
+      }
+    }
+  },
+  "baseline_detect_secrets": {
+    "metrics": {
+      "n_secrets": 1567,
+      "n_non_secrets": 2511,
+      "tp": 291,
+      "fp": 45,
+      "fn": 1276,
+      "recall": 0.1857,
+      "precision": 0.8661,
+      "f1": 0.3058,
+      "over_redaction": 0.0179,
+      "over_redaction_by_group": {
+        "hard_neg_other": 0.0728,
+        "hard_neg_pii": 0.001
+      },
+      "recall_by_label_type": {
+        "anthropic_api_key": 0.1875,
+        "aws_access_key_id": 1.0,
+        "aws_secret_access_key": 0.2778,
+        "azure_storage_key": 1.0,
+        "basic_auth_header": 0.0,
+        "datadog_api_key": 0.0,
+        "db_connection_string": 0.9667,
+        "digitalocean_token": 0.0,
+        "discord_bot_token": 1.0,
+        "gcp_api_key": 0.0714,
+        "gcp_service_account": 1.0,
+        "generic_api_key": 0.0554,
+        "generic_high_entropy": 0.2727,
+        "generic_password": 0.014,
+        "github_pat_classic": 1.0,
+        "github_pat_fine_grained": 0.0,
+        "github_token_oauth": 1.0,
+        "gitlab_pat": 0.9167,
+        "huggingface_token": 0.2,
+        "jwt": 1.0,
+        "npm_token": 0.1111,
+        "openai_api_key": 0.3889,
+        "private_key_pem": 0.8571,
+        "pypi_token": 1.0,
+        "sendgrid_api_key": 1.0,
+        "shopify_token": 0.1429,
+        "slack_token": 1.0,
+        "slack_webhook": 1.0,
+        "stripe_secret_key": 1.0,
+        "telegram_bot_token": 1.0,
+        "twilio_api_key": 1.0
+      }
+    },
+    "timing": {
+      "runs": 3,
+      "invalid_runs": 0,
+      "total_texts": 1925,
+      "mean_total_sec": 67.4361,
+      "std_total_sec": 9.4631,
+      "mean_ms_per_text": 35.032,
+      "kchar_per_sec": 27.4
+    },
+    "bootstrap_ci95": {
+      "recall": {
+        "ci95_low": 0.1642,
+        "ci95_high": 0.2082
+      },
+      "precision": {
+        "ci95_low": 0.8283,
+        "ci95_high": 0.9022
+      },
+      "f1": {
+        "ci95_low": 0.2756,
+        "ci95_high": 0.3361
+      },
+      "over_redaction": {
+        "ci95_low": 0.0125,
+        "ci95_high": 0.0236
+      }
+    }
+  },
+  "baseline_gitleaks": {
+    "metrics": {
+      "n_secrets": 1567,
+      "n_non_secrets": 2511,
+      "tp": 379,
+      "fp": 41,
+      "fn": 1188,
+      "recall": 0.2419,
+      "precision": 0.9024,
+      "f1": 0.3815,
+      "over_redaction": 0.0163,
+      "over_redaction_by_group": {
+        "hard_neg_other": 0.0626,
+        "hard_neg_pii": 0.0021
+      },
+      "recall_by_label_type": {
+        "anthropic_api_key": 1.0,
+        "aws_access_key_id": 0.2353,
+        "aws_secret_access_key": 0.8333,
+        "azure_storage_key": 1.0,
+        "basic_auth_header": 0.0,
+        "datadog_api_key": 0.3333,
+        "db_connection_string": 0.0,
+        "digitalocean_token": 1.0,
+        "discord_bot_token": 0.875,
+        "gcp_api_key": 1.0,
+        "gcp_service_account": 1.0,
+        "generic_api_key": 0.1743,
+        "generic_high_entropy": 0.5,
+        "generic_password": 0.0018,
+        "github_pat_classic": 1.0,
+        "github_pat_fine_grained": 1.0,
+        "github_token_oauth": 1.0,
+        "gitlab_pat": 1.0,
+        "huggingface_token": 0.8,
+        "jwt": 1.0,
+        "npm_token": 1.0,
+        "openai_api_key": 0.5,
+        "private_key_pem": 0.0,
+        "pypi_token": 1.0,
+        "sendgrid_api_key": 1.0,
+        "shopify_token": 1.0,
+        "slack_token": 0.8,
+        "slack_webhook": 1.0,
+        "stripe_secret_key": 1.0,
+        "telegram_bot_token": 0.0,
+        "twilio_api_key": 1.0
+      }
+    },
+    "timing": {
+      "runs": 3,
+      "invalid_runs": 0,
+      "total_texts": 1925,
+      "mean_total_sec": 3.2485,
+      "std_total_sec": 0.2152,
+      "mean_ms_per_text": 1.688,
+      "kchar_per_sec": 568.9
+    },
+    "bootstrap_ci95": {
+      "recall": {
+        "ci95_low": 0.2149,
+        "ci95_high": 0.2657
+      },
+      "precision": {
+        "ci95_low": 0.8736,
+        "ci95_high": 0.9298
+      },
+      "f1": {
+        "ci95_low": 0.3475,
+        "ci95_high": 0.4117
+      },
+      "over_redaction": {
+        "ci95_low": 0.0114,
+        "ci95_high": 0.0216
+      }
+    }
+  },
+  "variant_hybrid_full": {
+    "metrics": {
+      "n_secrets": 1567,
+      "n_non_secrets": 2511,
+      "tp": 506,
+      "fp": 22,
+      "fn": 1061,
+      "recall": 0.3229,
+      "precision": 0.9583,
+      "f1": 0.4831,
+      "over_redaction": 0.0088,
+      "over_redaction_by_group": {
+        "hard_neg_other": 0.0321,
+        "hard_neg_pii": 0.0016
+      },
+      "recall_by_label_type": {
+        "anthropic_api_key": 1.0,
+        "aws_access_key_id": 1.0,
+        "aws_secret_access_key": 0.6667,
+        "azure_storage_key": 1.0,
+        "basic_auth_header": 1.0,
+        "datadog_api_key": 0.7778,
+        "db_connection_string": 1.0,
+        "digitalocean_token": 1.0,
+        "discord_bot_token": 1.0,
+        "gcp_api_key": 1.0,
+        "gcp_service_account": 1.0,
+        "generic_api_key": 0.0717,
+        "generic_high_entropy": 0.2727,
+        "generic_password": 0.1839,
+        "github_pat_classic": 1.0,
+        "github_pat_fine_grained": 1.0,
+        "github_token_oauth": 1.0,
+        "gitlab_pat": 1.0,
+        "huggingface_token": 1.0,
+        "jwt": 0.9545,
+        "npm_token": 1.0,
+        "openai_api_key": 1.0,
+        "private_key_pem": 1.0,
+        "pypi_token": 1.0,
+        "sendgrid_api_key": 1.0,
+        "shopify_token": 1.0,
+        "slack_token": 1.0,
+        "slack_webhook": 1.0,
+        "stripe_secret_key": 1.0,
+        "telegram_bot_token": 1.0,
+        "twilio_api_key": 1.0
+      }
+    },
+    "timing": {
+      "runs": 3,
+      "invalid_runs": 0,
+      "total_texts": 1925,
+      "per_run_sec": [
+        3.2877,
+        2.9396,
+        0.8948
+      ],
+      "mean_total_sec": 2.374,
+      "std_total_sec": 1.2928,
+      "mean_ms_per_text": 1.233,
+      "kchar_per_sec": 778.44
+    },
+    "resources": {
+      "mean_cpu_sec": 2.2865,
+      "peak_python_memory_mb": 0.007,
+      "note": "in_process_python"
+    },
+    "bootstrap_ci95": {
+      "recall": {
+        "ci95_low": 0.2954,
+        "ci95_high": 0.3529
+      },
+      "precision": {
+        "ci95_low": 0.9403,
+        "ci95_high": 0.9755
+      },
+      "f1": {
+        "ci95_low": 0.4518,
+        "ci95_high": 0.516
+      },
+      "over_redaction": {
+        "ci95_low": 0.005,
+        "ci95_high": 0.0126
+      }
+    },
+    "error_analysis": {
+      "fp_by_group": {
+        "hard_neg_other": 19,
+        "hard_neg_pii": 3
+      },
+      "fp_by_neg_label_type": {
+        "neg_base64_data": {
+          "fp": 4,
+          "total": 41,
+          "rate": 0.0976
+        },
+        "neg_example_key": {
+          "fp": 1,
+          "total": 3,
+          "rate": 0.3333
+        },
+        "neg_git_sha": {
+          "fp": 0,
+          "total": 83,
+          "rate": 0.0
+        },
+        "neg_hash": {
+          "fp": 0,
+          "total": 128,
+          "rate": 0.0
+        },
+        "neg_hex_color": {
+          "fp": 0,
+          "total": 34,
+          "rate": 0.0
+        },
+        "neg_natural_token": {
+          "fp": 3,
+          "total": 34,
+          "rate": 0.0882
+        },
+        "neg_near_miss": {
+          "fp": 10,
+          "total": 29,
+          "rate": 0.3448
+        },
+        "neg_pii": {
+          "fp": 3,
+          "total": 1920,
+          "rate": 0.0016
+        },
+        "neg_placeholder": {
+          "fp": 0,
+          "total": 13,
+          "rate": 0.0
+        },
+        "neg_uuid": {
+          "fp": 0,
+          "total": 155,
+          "rate": 0.0
+        },
+        "neg_version_or_id": {
+          "fp": 1,
+          "total": 71,
+          "rate": 0.0141
+        }
+      },
+      "top_fn_label_types": {
+        "generic_api_key": {
+          "fn": 570,
+          "total": 614,
+          "miss_rate": 0.9283
+        },
+        "generic_password": {
+          "fn": 466,
+          "total": 571,
+          "miss_rate": 0.8161
+        },
+        "generic_high_entropy": {
+          "fn": 16,
+          "total": 22,
+          "miss_rate": 0.7273
+        },
+        "aws_secret_access_key": {
+          "fn": 6,
+          "total": 18,
+          "miss_rate": 0.3333
+        },
+        "datadog_api_key": {
+          "fn": 2,
+          "total": 9,
+          "miss_rate": 0.2222
+        },
+        "jwt": {
+          "fn": 1,
+          "total": 22,
+          "miss_rate": 0.0455
+        }
+      }
+    }
+  },
+  "ablation_providers_only": {
+    "metrics": {
+      "n_secrets": 1567,
+      "n_non_secrets": 2511,
+      "tp": 368,
+      "fp": 14,
+      "fn": 1199,
+      "recall": 0.2348,
+      "precision": 0.9634,
+      "f1": 0.3776,
+      "over_redaction": 0.0056,
+      "over_redaction_by_group": {
+        "hard_neg_other": 0.0203,
+        "hard_neg_pii": 0.001
+      },
+      "recall_by_label_type": {
+        "anthropic_api_key": 1.0,
+        "aws_access_key_id": 1.0,
+        "aws_secret_access_key": 0.5,
+        "azure_storage_key": 1.0,
+        "basic_auth_header": 1.0,
+        "datadog_api_key": 0.0,
+        "db_connection_string": 1.0,
+        "digitalocean_token": 1.0,
+        "discord_bot_token": 1.0,
+        "gcp_api_key": 1.0,
+        "gcp_service_account": 1.0,
+        "generic_api_key": 0.0309,
+        "generic_high_entropy": 0.0455,
+        "generic_password": 0.0123,
+        "github_pat_classic": 1.0,
+        "github_pat_fine_grained": 1.0,
+        "github_token_oauth": 1.0,
+        "gitlab_pat": 1.0,
+        "huggingface_token": 1.0,
+        "jwt": 0.9545,
+        "npm_token": 1.0,
+        "openai_api_key": 1.0,
+        "private_key_pem": 1.0,
+        "pypi_token": 1.0,
+        "sendgrid_api_key": 1.0,
+        "shopify_token": 1.0,
+        "slack_token": 1.0,
+        "slack_webhook": 1.0,
+        "stripe_secret_key": 1.0,
+        "telegram_bot_token": 1.0,
+        "twilio_api_key": 1.0
+      }
+    },
+    "timing": {
+      "runs": 3,
+      "invalid_runs": 0,
+      "total_texts": 1925,
+      "per_run_sec": [
+        0.482,
+        0.48,
+        0.4839
+      ],
+      "mean_total_sec": 0.4819,
+      "std_total_sec": 0.0019,
+      "mean_ms_per_text": 0.25,
+      "kchar_per_sec": 3834.53
+    },
+    "resources": {
+      "mean_cpu_sec": 0.4792,
+      "peak_python_memory_mb": 0.006,
+      "note": "in_process_python"
+    },
+    "bootstrap_ci95": {
+      "recall": {
+        "ci95_low": 0.2106,
+        "ci95_high": 0.2598
+      },
+      "precision": {
+        "ci95_low": 0.9427,
+        "ci95_high": 0.981
+      },
+      "f1": {
+        "ci95_low": 0.3457,
+        "ci95_high": 0.4099
+      },
+      "over_redaction": {
+        "ci95_low": 0.0029,
+        "ci95_high": 0.0089
+      }
+    }
+  },
+  "ablation_no_neg_guards": {
+    "metrics": {
+      "n_secrets": 1567,
+      "n_non_secrets": 2511,
+      "tp": 510,
+      "fp": 25,
+      "fn": 1057,
+      "recall": 0.3255,
+      "precision": 0.9533,
+      "f1": 0.4853,
+      "over_redaction": 0.01,
+      "over_redaction_by_group": {
+        "hard_neg_other": 0.0372,
+        "hard_neg_pii": 0.0016
+      },
+      "recall_by_label_type": {
+        "anthropic_api_key": 1.0,
+        "aws_access_key_id": 1.0,
+        "aws_secret_access_key": 0.6667,
+        "azure_storage_key": 1.0,
+        "basic_auth_header": 1.0,
+        "datadog_api_key": 0.7778,
+        "db_connection_string": 1.0,
+        "digitalocean_token": 1.0,
+        "discord_bot_token": 1.0,
+        "gcp_api_key": 1.0,
+        "gcp_service_account": 1.0,
+        "generic_api_key": 0.0765,
+        "generic_high_entropy": 0.3182,
+        "generic_password": 0.1839,
+        "github_pat_classic": 1.0,
+        "github_pat_fine_grained": 1.0,
+        "github_token_oauth": 1.0,
+        "gitlab_pat": 1.0,
+        "huggingface_token": 1.0,
+        "jwt": 0.9545,
+        "npm_token": 1.0,
+        "openai_api_key": 1.0,
+        "private_key_pem": 1.0,
+        "pypi_token": 1.0,
+        "sendgrid_api_key": 1.0,
+        "shopify_token": 1.0,
+        "slack_token": 1.0,
+        "slack_webhook": 1.0,
+        "stripe_secret_key": 1.0,
+        "telegram_bot_token": 1.0,
+        "twilio_api_key": 1.0
+      }
+    },
+    "timing": {
+      "runs": 3,
+      "invalid_runs": 0,
+      "total_texts": 1925,
+      "per_run_sec": [
+        0.8505,
+        0.841,
+        0.8417
+      ],
+      "mean_total_sec": 0.8444,
+      "std_total_sec": 0.0053,
+      "mean_ms_per_text": 0.439,
+      "kchar_per_sec": 2188.56
+    },
+    "resources": {
+      "mean_cpu_sec": 0.8333,
+      "peak_python_memory_mb": 0.006,
+      "note": "in_process_python"
+    },
+    "bootstrap_ci95": {
+      "recall": {
+        "ci95_low": 0.2983,
+        "ci95_high": 0.3556
+      },
+      "precision": {
+        "ci95_low": 0.9346,
+        "ci95_high": 0.9711
+      },
+      "f1": {
+        "ci95_low": 0.4546,
+        "ci95_high": 0.518
+      },
+      "over_redaction": {
+        "ci95_low": 0.0059,
+        "ci95_high": 0.0142
+      }
+    }
+  },
+  "_metadata": {
+    "hardware_env": {
+      "os": "Windows-11-10.0.26200-SP0",
+      "machine": "AMD64",
+      "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+      "cpu_logical_cores": 16,
+      "ram_gb": 15.71,
+      "python_version": "3.14.8",
+      "packages": {
+        "pandas": "3.0.6",
+        "numpy": "2.5.3",
+        "pyarrow": "25.0.1",
+        "detect-secrets": "1.5.0",
+        "pytest": "9.1.1",
+        "gitleaks": "8.30.1"
+      }
+    },
+    "experiment_params": {
+      "split": "test",
+      "runs": 3,
+      "seed": 42,
+      "bootstrap_n": 500,
+      "entropy_threshold_password": 2.4,
+      "entropy_threshold_api_key": 3.0,
+      "min_len_password": 6,
+      "min_len_api_key": 10,
+      "logging_bench_messages": 2000
+    },
+    "statistical_tests": {
+      "mcnemar_variant_vs_regex_on_secrets": {
+        "n01_b_better": 113,
+        "n10_a_better": 2,
+        "chi2_continuity_corrected": 105.2174,
+        "p_value": 3.212e-31,
+        "significant_at_0_01": true
+      },
+      "mcnemar_variant_vs_regex_overall": {
+        "n01_b_better": 115,
+        "n10_a_better": 9,
+        "chi2_continuity_corrected": 88.9113,
+        "p_value": 1.445e-24,
+        "significant_at_0_01": true
+      }
+    }
+  }
+}

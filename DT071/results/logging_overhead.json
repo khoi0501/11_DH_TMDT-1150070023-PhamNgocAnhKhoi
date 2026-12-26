@@ -1,0 +1,28 @@
+{
+  "raw_formatter": {
+    "runs": 3,
+    "n_messages": 2000,
+    "mean_total_sec": 0.0216,
+    "std_total_sec": 0.0023,
+    "us_per_log": 10.82,
+    "logs_per_sec": 92442.7
+  },
+  "structured_json_only": {
+    "runs": 3,
+    "n_messages": 2000,
+    "mean_total_sec": 0.0277,
+    "std_total_sec": 0.0003,
+    "us_per_log": 13.87,
+    "logs_per_sec": 72104.8
+  },
+  "structured_json_redacting": {
+    "runs": 3,
+    "n_messages": 2000,
+    "mean_total_sec": 0.1261,
+    "std_total_sec": 0.001,
+    "us_per_log": 63.05,
+    "logs_per_sec": 15859.8
+  },
+  "redaction_overhead_us_per_log": 49.18,
+  "redaction_overhead_pct_vs_json": 355.23
+}

@@ -1,0 +1,89 @@
+{
+  "n_rows_after_clean": 19869,
+  "n_unique_texts": 9622,
+  "n_rows_train": 15791,
+  "n_rows_test": 4078,
+  "n_unique_texts_train": 7697,
+  "n_unique_texts_test": 1925,
+  "class_imbalance": {
+    "overall": {
+      "n_secret": 7972,
+      "n_non_secret": 11897,
+      "pct_secret": 40.12,
+      "pct_non_secret": 59.88
+    },
+    "train": {
+      "n_secret": 6405,
+      "n_non_secret": 9386,
+      "pct_secret": 40.56,
+      "pct_non_secret": 59.44
+    },
+    "test": {
+      "n_secret": 1567,
+      "n_non_secret": 2511,
+      "pct_secret": 38.43,
+      "pct_non_secret": 61.57
+    }
+  },
+  "group_distribution": {
+    "hard_neg_pii": 8976,
+    "credential": 7972,
+    "hard_neg_other": 2921
+  },
+  "label_type_distribution": {
+    "neg_pii": 8976,
+    "generic_api_key": 3138,
+    "generic_password": 2907,
+    "neg_uuid": 841,
+    "neg_hash": 665,
+    "neg_git_sha": 380,
+    "neg_version_or_id": 319,
+    "neg_near_miss": 174,
+    "neg_base64_data": 171,
+    "neg_natural_token": 163,
+    "db_connection_string": 144,
+    "jwt": 123,
+    "neg_hex_color": 120,
+    "stripe_secret_key": 119,
+    "generic_high_entropy": 115,
+    "basic_auth_header": 99,
+    "openai_api_key": 96,
+    "anthropic_api_key": 80,
+    "aws_access_key_id": 80,
+    "aws_secret_access_key": 71,
+    "npm_token": 67,
+    "gcp_api_key": 62,
+    "sendgrid_api_key": 61,
+    "slack_webhook": 59,
+    "twilio_api_key": 58,
+    "neg_placeholder": 56,
+    "github_token_oauth": 56,
+    "huggingface_token": 55,
+    "gitlab_pat": 54,
+    "datadog_api_key": 54,
+    "telegram_bot_token": 51,
+    "slack_token": 49,
+    "github_pat_classic": 48,
+    "azure_storage_key": 48,
+    "pypi_token": 43,
+    "private_key_pem": 43,
+    "discord_bot_token": 41,
+    "digitalocean_token": 39,
+    "gcp_service_account": 39,
+    "shopify_token": 38,
+    "github_pat_fine_grained": 35,
+    "neg_example_key": 32
+  },
+  "pct_multi_label_texts": 38.21,
+  "n_multi_label_texts": 3677,
+  "n_json_valid_texts": 300,
+  "text_length_stats": {
+    "min": 53,
+    "max": 7789,
+    "mean": 960.38,
+    "median": 727.0,
+    "p25": 366.0,
+    "p75": 1287.0,
+    "p95": 2578.899999999998
+  }
+}

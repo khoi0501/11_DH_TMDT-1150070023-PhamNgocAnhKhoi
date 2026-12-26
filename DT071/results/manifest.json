@@ -1,0 +1,68 @@
+{
+  "source": "Prowl Secrets Corpus (source=log)",
+  "dataset_repo": "Podric/prowl-secrets-corpus",
+  "dataset_version": "prowl_logs.json (filtered source=log, 2026-10)",
+  "license": "CC BY-NC 4.0",
+  "downloaded_on": "2026-12-22",
+  "prepared_on": "2026-12-22T11:04:57",
+  "seed": 42,
+  "train_ratio": 0.8,
+  "split_rule": "group split by unique text (no text leaks across train/test)",
+  "schema": {
+    "raw_columns": {
+      "text": "str",
+      "label_binary": "int64",
+      "label_type": "str",
+      "value": "str",
+      "span": "object",
+      "source": "str"
+    },
+    "processed_columns": {
+      "text": "str",
+      "label_binary": "int64",
+      "label_type": "str",
+      "value": "str",
+      "span": "object",
+      "source": "str",
+      "is_secret": "int64",
+      "span_start": "int64",
+      "span_end": "int64",
+      "group": "str"
+    }
+  },
+  "data_quality": {
+    "raw_null_counts": {
+      "text": 0,
+      "label_binary": 0,
+      "label_type": 0,
+      "value": 0,
+      "span": 0,
+      "source": 0
+    },
+    "empty_text_count": 0,
+    "train_test_text_overlap": 0,
+    "pct_secret_overall": 40.12
+  },
+  "files": {
+    "raw": {
+      "path": "D:\\DT071\\dataset\\prowl_logs.json",
+      "sha256": "6731f3a20e862332db902a15b336fd84b632ac16ffb91a405a0b11fc6eb5025f",
+      "n_rows": 19883
+    },
+    "train": {
+      "path": "D:\\DT071\\data\\train.parquet",
+      "sha256": "a569848fda7c42a4e9b540c07b083aeb8936191016c2b1c165bf32acf40d0324",
+      "n_rows": 15791
+    },
+    "test": {
+      "path": "D:\\DT071\\data\\test.parquet",
+      "sha256": "a444229face436344b6be624b3dec5be7153cce2a0d020666cf6a5d1811d11d5",
+      "n_rows": 4078
+    }
+  },
+  "rows_dropped": {
+    "bad_span": 14,
+    "duplicate_text_value": 0,
+    "total": 14
+  }
+}
